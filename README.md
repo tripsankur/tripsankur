@@ -7,7 +7,7 @@ I'm a data & AI engineering lead in Sydney with 14 years across telecom and bank
 run governed lakehouse platforms on Databricks. Outside work I build with Claude Code: agents, skills and
 small pipelines that do real work and still let a person approve what ships.
 
-### the one i'd start with
+### The one I'd start with
 
 **[brain-os](https://github.com/tripsankur/brain-os)**: Claude Code forgets everything between sessions.
 brain-os gives it a memory in a plain Markdown (Obsidian) vault: every session is journalled automatically,
@@ -18,7 +18,7 @@ brain-os gives it a memory in a plain Markdown (Obsidian) vault: every session i
 /plugin install brain-os@brain-os
 ```
 
-### the rest
+### The rest
 
 - [**pipeline-factory**](https://github.com/tripsankur/pipeline-factory): a Databricks App that turns
   interface contracts into reviewed, reconciled ingestion pipelines. The LLM writes the specs, metadata
@@ -35,18 +35,18 @@ brain-os gives it a memory in a plain Markdown (Obsidian) vault: every session i
 - [**ai-tutor-feed**](https://github.com/tripsankur/ai-tutor-feed): a Data & AI learning podcast and
   course site generated from written notes ([listen](https://tripsankur.github.io/ai-tutor-feed/)).
 
-### the day job
+### The day job
 
 Design and delivery lead for data engineering at Optus. I architected a retention and archival lakehouse on
 Azure Databricks (540+ billion records), built self-service Databricks Apps with governance in Unity
 Catalog, and wrote the standards 50+ builders use to ship their own apps. I talked about that at Databricks
 Data + AI World Tour Sydney 2026.
 
-### what i like
+### What I like
 
-- building with Claude Code, and finding where agents help and where a human still has to decide
-- data platforms that make data self-service without making it unsafe
-- trading systems: market-structure indicators and backtests in TradingView, MT5 and Python
-- teaching: conference talks, weekly LinkedIn posts, and the AI Tutor podcast
+- Building with Claude Code, and finding where agents help and where a human still has to decide
+- Data platforms that make data self-service without making it unsafe
+- Trading systems: market-structure indicators and backtests in TradingView, MT5 and Python
+- Teaching: conference talks, weekly LinkedIn posts, and the AI Tutor podcast
 
 [LinkedIn](https://www.linkedin.com/in/tripathi-ankur)
