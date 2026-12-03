@@ -13,7 +13,10 @@ small pipelines that do real work and still let a person approve what ships.
 brain-os gives it a memory in a plain Markdown (Obsidian) vault: every session is journalled automatically,
 `/brain end` curates status and decisions, and the next session starts with the context it needs.
 
-<!-- BRAIN_INSTALL -->
+```
+/plugin marketplace add tripsankur/brain-os
+/plugin install brain-os@brain-os
+```
 
 ### the rest
 
