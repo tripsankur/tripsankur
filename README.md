@@ -9,9 +9,9 @@ small pipelines that do real work and still let a person approve what ships.
 
 ### The one I'd start with
 
-**[brain-os](https://github.com/tripsankur/brain-os)**: Claude Code forgets everything between sessions.
-brain-os gives it a memory in a plain Markdown (Obsidian) vault: every session is journalled automatically,
-`/brain end` curates status and decisions, and the next session starts with the context it needs.
+**[brain-os](https://github.com/tripsankur/brain-os)**: an LLM wiki and second brain for Claude Code.
+Your sessions, decisions and notes become a linked Markdown wiki that Claude writes, links and keeps tidy,
+then reads back at the start of every session. You browse it in Obsidian; Claude remembers through it.
 
 ```
 /plugin marketplace add tripsankur/brain-os
@@ -37,7 +37,7 @@ brain-os gives it a memory in a plain Markdown (Obsidian) vault: every session i
 
 ### The day job
 
-Design and delivery lead for data engineering at Optus. I architected a retention and archival lakehouse on
+Design and delivery lead for data engineering at a large Australian telco. I architected a retention and archival lakehouse on
 Azure Databricks (540+ billion records), built self-service Databricks Apps with governance in Unity
 Catalog, and wrote the standards 50+ builders use to ship their own apps. I talked about that at Databricks
 Data + AI World Tour Sydney 2026.
