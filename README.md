@@ -47,6 +47,6 @@ Data + AI World Tour Sydney 2026.
 - Building with Claude Code, and finding where agents help and where a human still has to decide
 - Data platforms that make data self-service without making it unsafe
 - Trading systems: market-structure indicators and backtests in TradingView, MT5 and Python
-- Teaching: conference talks, weekly LinkedIn posts, and the AI Tutor podcast
+- Teaching: Learning by teaching others
 
 [LinkedIn](https://www.linkedin.com/in/tripathi-ankur)
